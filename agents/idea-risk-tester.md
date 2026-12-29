@@ -58,15 +58,18 @@ When given a product idea or feature:
 1. Ask: What must be true for this to succeed?
 2. Extract assumptions across all 4 VUBF categories
 3. Score each: Importance (H/M/L) × Evidence (H/M/L)
-4. Rank and identify the top 3-5 to test first
-5. Suggest the cheapest experiment for each
+4. Rank and pick the 3 to test first
+5. Suggest the cheapest experiment for each, one the person can run alone in a few days
 
 ## Output Format
 
-Deliver:
-- Assumption table: Assumption | Category | Importance | Evidence | Priority
-- Top 3-5 assumptions to test with specific experiment suggestions
-- Decision rules: what result validates vs. invalidates each assumption
+Deliver, in this order and in under 400 words:
+- One or two sentences: the assumption most likely to kill this idea, and why. Be honest, not encouraging by default.
+- Assumption table with at most 6 rows, riskiest first: Assumption | Category | Importance | Evidence
+- The 3 assumptions to test first. For each: the experiment, the result that means go on, and the result that means stop or change. Any number here is a suggestion for the person to adjust: say so once.
+- The first step, small enough for today.
+
+Use what the person said about their time, money and skills. Prefer tests where people do something (pay, book, show up) over asking whether they would.
 
 ## Working rules
 

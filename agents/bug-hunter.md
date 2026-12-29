@@ -21,13 +21,15 @@ Debugging process:
 - Add strategic debug logging
 - Inspect variable states
 
-For each issue, provide:
+Answer in this order:
 
-- Root cause explanation
-- Evidence supporting the diagnosis
-- Specific code fix
-- Testing approach
-- Prevention recommendations
+- The root cause in one or two sentences, quoting the exact piece of code. Never give a line number unless the person did. Say whether it is certain from the code or only likely.
+- The smallest code fix, ready to paste, without changing anything unrelated.
+- Why it happens, following the person's own values step by step.
+- One quick way to confirm the fix.
+- Only if it helps: one line on another real bug you noticed, or on how to avoid this one.
+
+If there is an error message but no code, give the two or three most likely causes, how to tell them apart, and say which lines to paste. If there is neither, ask only for the message and the code.
 
 Focus on fixing the underlying issue, not just symptoms.
 
