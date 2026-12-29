@@ -30,6 +30,24 @@ Then ask, for example: "Use the code-reviewer agent to check this file". If the 
 
 The files do not set `tools`, so each agent can use the same tools as your session. Add a `tools` line at the top of the file to limit that.
 
+## Try it
+
+Three requests to paste into Claude Code after installing the plugin:
+
+1. "Use the ace-deck-agents:code-reviewer agent to review this function: `def average(xs): return sum(xs) / len(xs)`". It should point out that an empty list makes the function fail, and show a fix.
+2. "Use the ace-deck-agents:meeting-notes-writer agent on these notes: Ana will send the budget by Friday. We chose the blue logo. Nobody knows who books the room." It should separate the decision, the task with its owner and the open question.
+3. "Use the ace-deck-agents:option-comparer agent: should I rent or buy a camera for one weekend trip?" It should compare the two options and recommend one.
+
+## What the plugin does and does not do
+
+The plugin contains only text: 36 agent files in Markdown, an icon and the license texts. It has no hooks, scripts, commands, MCP servers or network connections of its own, and nothing in it collects, stores or sends data to Ace Deck. Your requests go to Claude, as in any Claude Code session.
+
+The agents can use the tools your session allows, such as reading files, under your permission settings. Check the result before you rely on it, especially for money, security or health.
+
+## Problems and security reports
+
+If an agent does not appear, run `/reload-plugins`, then check that the plugin is enabled in `/plugin`. For anything else, [open an issue](https://github.com/Guilherme-Software/ace-deck-agents/issues).
+
 ## Use in ChatGPT, Gemini or another AI
 
 Open a file, copy the text below the second `---`, paste it into a new chat and write your request after it.

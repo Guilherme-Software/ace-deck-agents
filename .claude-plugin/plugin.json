@@ -1,6 +1,7 @@
 {
   "name": "ace-deck-agents",
   "displayName": "Ace Deck agents",
+  "version": "1.0.0",
   "description": "36 ready-made Claude Code subagents for code review, debugging, tests, SQL, planning, writing, marketing and everyday tasks.",
   "author": {
     "name": "Ace Deck",
