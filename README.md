@@ -48,6 +48,29 @@ The agents can use the tools your session allows, such as reading files, under y
 
 If an agent does not appear, run `/reload-plugins`, then check that the plugin is enabled in `/plugin`. For anything else, [open an issue](https://github.com/Guilherme-Software/ace-deck-agents/issues).
 
+## Install as skills
+
+The 28 MIT-licensed agents are also available as [Agent Skills](https://agentskills.io) in `skills/`, for Claude Code, Codex, Cursor, Hermes Agent and other tools that read this format.
+
+With the [skills CLI](https://github.com/vercel-labs/skills) (needs Node.js):
+
+```sh
+npx skills add Guilherme-Software/ace-deck-agents --list
+npx skills add Guilherme-Software/ace-deck-agents --skill bug-hunter
+```
+
+In [Hermes Agent](https://hermes-agent.nousresearch.com/docs/user-guide/features/skills):
+
+```sh
+hermes skills install Guilherme-Software/ace-deck-agents/skills/bug-hunter
+```
+
+The skills CLI sends anonymous install data to its makers. Set `DISABLE_TELEMETRY=1` to turn that off. In Claude Code, choose the plugin or the skills, not both: they contain the same prompts.
+
+## Did it work?
+
+Say if an agent helped on its [card](https://acedeck.pages.dev/agents): one tap, no account. To report where it failed, [open an issue](https://github.com/Guilherme-Software/ace-deck-agents/issues/new/choose). When a report improves a prompt, the new version credits who helped.
+
 ## Use in ChatGPT, Gemini or another AI
 
 Open a file, copy the text below the second `---`, paste it into a new chat and write your request after it.
