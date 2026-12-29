@@ -1,0 +1,14 @@
+{
+  "name": "ace-deck",
+  "description": "Ready-made Claude Code subagents from Ace Deck.",
+  "owner": {
+    "name": "Ace Deck",
+    "url": "https://acedeck.pages.dev"
+  },
+  "plugins": [
+    {
+      "name": "ace-deck-agents",
+      "source": "./"
+    }
+  ]
+}

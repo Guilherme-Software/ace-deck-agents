@@ -1,0 +1,26 @@
+{
+  "name": "ace-deck-agents",
+  "displayName": "Ace Deck agents",
+  "description": "36 ready-made Claude Code subagents for code review, debugging, tests, SQL, planning, writing, marketing and everyday tasks.",
+  "author": {
+    "name": "Ace Deck",
+    "url": "https://acedeck.pages.dev"
+  },
+  "homepage": "https://acedeck.pages.dev",
+  "repository": "https://github.com/Guilherme-Software/ace-deck-agents",
+  "license": "SEE LICENSE IN README.md",
+  "keywords": [
+    "agents",
+    "subagents",
+    "prompts",
+    "code-review",
+    "debugging",
+    "testing",
+    "sql",
+    "python",
+    "react",
+    "planning",
+    "writing",
+    "marketing"
+  ]
+}

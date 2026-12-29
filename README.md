@@ -1,8 +1,21 @@
 # Ace Deck AI agents
 
-This repository has 36 AI agent prompts, one Markdown file each, for tasks such as reviewing code, planning a project or writing a difficult message. They are the agents of [Ace Deck](https://acedeck.pages.dev), where each one also has a page with examples and limits.
+This repository has 36 ready-made agents for Claude Code (subagents), one Markdown file each, for tasks such as reviewing code, planning a project or writing a difficult message. You can install them all as a plugin, copy only the ones you want, or paste a prompt into another AI. They are the agents of [Ace Deck](https://acedeck.pages.dev), where each one also has a page with examples and limits.
 
-## Use in Claude Code
+## Install in Claude Code
+
+Run these two commands inside Claude Code to install all 36 agents:
+
+```
+/plugin marketplace add Guilherme-Software/ace-deck-agents
+/plugin install ace-deck-agents@ace-deck
+```
+
+Then ask, for example: "Use the ace-deck-agents:code-reviewer agent to check this file". If the agents do not appear, run `/reload-plugins` or start a new session.
+
+With all 36 installed, their names and descriptions add about 1,500 tokens to every session. To avoid that, copy only the ones you need.
+
+### Or copy only the agents you want
 
 Copy the files you want into `~/.claude/agents` (all your projects) or `.claude/agents` (one project):
 
