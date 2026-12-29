@@ -1,0 +1,69 @@
+This license covers ONLY the 28 files listed below, which are adapted from
+MIT-licensed projects. It does not cover any other file in this repository.
+See the "Licenses" section of README.md.
+
+Copyright (c) 2025 0xfurai
+(https://github.com/0xfurai/claude-code-subagents, original text in licenses/0xfurai-claude-code-subagents.txt)
+  agents/css-expert.md
+  agents/python-expert.md
+  agents/react-expert.md
+  agents/sql-expert.md
+
+Copyright (c) 2026 AI Agents Kit
+(https://github.com/aiagentskit/claude-agents-library, original text in licenses/aiagentskit-claude-agents-library.txt)
+  agents/api-tester.md
+  agents/app-store-page-writer.md
+  agents/budget-tracker.md
+  agents/customer-feedback-reader.md
+  agents/customer-support-writer.md
+  agents/instagram-planner.md
+
+Copyright (c) 2025 ian nuttall
+(https://github.com/iannuttall/claude-agents, original text in licenses/iannuttall-claude-agents.txt)
+  agents/product-requirements-writer.md
+
+Copyright (c) 2025 AgentLand Contributors
+(https://github.com/msitarzewski/agency-agents, original text in licenses/msitarzewski-agency-agents.txt)
+  agents/book-co-author.md
+  agents/git-guide.md
+  agents/meeting-notes-writer.md
+  agents/software-architect.md
+
+Copyright (c) 2025 VoltAgent
+(https://github.com/VoltAgent/awesome-claude-code-subagents, original text in licenses/VoltAgent-awesome-claude-code-subagents.txt)
+  agents/ab-test-analyst.md
+  agents/backlog-organizer.md
+  agents/first-principles-thinker.md
+  agents/growth-planner.md
+  agents/idea-risk-tester.md
+
+Copyright (c) 2024 Seth Hobson
+(https://github.com/wshobson/agents, original text in licenses/wshobson-agents.txt)
+  agents/bug-hunter.md
+  agents/diagram-maker.md
+  agents/legacy-code-modernizer.md
+  agents/sales-writer.md
+  agents/search-titles-and-descriptions.md
+  agents/seo-article-writer.md
+  agents/threat-modeler.md
+  agents/tutorial-writer.md
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
