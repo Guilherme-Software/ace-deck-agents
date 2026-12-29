@@ -6,6 +6,33 @@ This repository has 36 ready-made agents for Claude Code (subagents), one Markdo
 
 Open a card, type what you need and it opens in your own ChatGPT or Claude with the prompt already written: [bug hunter](https://acedeck.pages.dev/agents/bug-hunter?ref=github), [difficult message writer](https://acedeck.pages.dev/agents/difficult-message-writer?ref=github), [option comparer](https://acedeck.pages.dev/agents/option-comparer?ref=github), [meeting notes writer](https://acedeck.pages.dev/agents/meeting-notes-writer?ref=github) or [any other](https://acedeck.pages.dev/agents?ref=github).
 
+## See one working
+
+The [Meeting notes writer](https://acedeck.pages.dev/agents/meeting-notes-writer?ref=github) got these notes:
+
+> Dec 15, Ana, Leo and me (Rui). site launch. talked about pushing it to february, ana wants to ask the client first. leo does the contact form by friday. we agreed no blog in the first version. someone has to buy the domain
+
+And gave back:
+
+```
+Meeting Notes — Dec 15, site launch
+
+Date: Dec 15
+Attendees: Ana, Leo, Rui
+
+Decisions
+1. The first version of the site will not have a blog.
+
+Action Items
+1. Build the contact form — Owner: Leo — Due: Friday
+2. Buy the domain — Owner: unassigned — Due: not specified
+
+Open Questions
+- Will the launch move to February? Ana wants to ask the client first.
+```
+
+Written by Claude Opus 5.6 following the prompt, on December 29, 2026. Nobody took the domain task, so it stays unassigned, and the February launch stays an open question because nobody decided it.
+
 ## Install in Claude Code
 
 Run these two commands inside Claude Code to install all 36 agents:
