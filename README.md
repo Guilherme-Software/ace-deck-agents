@@ -6,6 +6,12 @@ This repository has 36 ready-made agents for Claude Code (subagents), one Markdo
 
 Open a card, type what you need and it opens in your own ChatGPT or Claude with the prompt already written: [bug hunter](https://acedeck.pages.dev/agents/bug-hunter?ref=github), [difficult message writer](https://acedeck.pages.dev/agents/difficult-message-writer?ref=github), [option comparer](https://acedeck.pages.dev/agents/option-comparer?ref=github), [meeting notes writer](https://acedeck.pages.dev/agents/meeting-notes-writer?ref=github) or [any other](https://acedeck.pages.dev/agents?ref=github).
 
+## The desktop app
+
+Do not know which agent to use? The free [Ace Deck app](https://acedeck.pages.dev/?ref=github#download) picks one for you. Type your request the way it comes out, and the app rewrites it, chooses the agent and answers with the AI you connect, such as your Claude plan. That AI may have its own costs or limits.
+
+It runs on Windows and Linux, not on Mac or phones. The app is closed source, so its code is not in this repository, and it is not signed yet, so Windows may show a warning when you open the installer.
+
 ## See one working
 
 The [Meeting notes writer](https://acedeck.pages.dev/agents/meeting-notes-writer?ref=github) got these notes:
@@ -150,12 +156,6 @@ Open a file, copy the text below the second `---`, paste it into a new chat and 
 The site also shows the [orchestrator](https://acedeck.pages.dev/agents/orchestrator), the prompt that picks an agent for each request. It is not included here because it only works inside the app.
 
 In the adapted agents, the closing rules differ slightly from the site: the site version says the agent cannot open files or run code, which is not true in Claude Code.
-
-## The desktop app
-
-Ace Deck is also a free desktop app for Windows and Linux, available at [acedeck.pages.dev](https://acedeck.pages.dev).
-It rewrites a simple request more clearly, picks an agent and answers with the AI you connect, which may have its own costs or limits.
-The app's source code is closed and is not in this repository.
 
 ## Licenses
 
